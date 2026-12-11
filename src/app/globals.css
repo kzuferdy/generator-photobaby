@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+:root {
+  --font-fredoka: "Fredoka", sans-serif;
+  --font-playfair: "Playfair Display", serif;
+  --font-jakarta: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
 @layer base {
   body {
     font-family: var(--font-jakarta), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
